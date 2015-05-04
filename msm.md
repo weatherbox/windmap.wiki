@@ -8,3 +8,5 @@ MSM
 [配信技術に関する技術情報 第205号](http://www.data.jma.go.jp/add/suishin/jyouhou/pdf/205.pdf)
 
 
+![msm1](wiki/images/msm1.png)
+![msm2](wiki/images/msm2.png)
