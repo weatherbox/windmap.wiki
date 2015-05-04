@@ -1,7 +1,6 @@
 MSM
 =====
 
-# MSM
 `0.05°×0.0625°` メソ数値予報モデル　5kmメッシュ
 
 [MSM仕様](http://www.jmbsc.or.jp/hp/online/f-online0c.html)
