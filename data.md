@@ -6,9 +6,13 @@ Data
 MongoLab Free 496MB * ??
 
 
-# GPV Data Structure
+# データ量
 
-1 item = 1 row
+
+
+# データ構造
+
+1 document = 1 row
 
 collection: surface_wind_u
 
