@@ -6,4 +6,4 @@ WindMap
 
 # 気象データGPV
 
-MSMを使用。
+[MSM](/tattii/windmap/wiki/msm)を使用。
