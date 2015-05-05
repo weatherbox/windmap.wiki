@@ -16,7 +16,7 @@ http://database.rish.kyoto-u.ac.jp/arch/jmadata/gpv-original.html
 
 ## 生存圏データベースでの更新
 
-|初期時刻|+9h |
+|初期時刻(UTC)| |
 |:-----|:----|
 |00    |11:17|
 |03    |14:17|
