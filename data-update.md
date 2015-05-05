@@ -1,6 +1,13 @@
 データ更新
 =====
 
+# Heroku Scheduler
+
+Hourly :20 PX
+
+
+# データ
+
 気象庁データ - 生存圏データベース  
 http://database.rish.kyoto-u.ac.jp/arch/jmadata/gpv-original.html
 
