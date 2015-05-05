@@ -3,7 +3,7 @@
 
 # Heroku Scheduler
 
-Hourly :20 PX
+PX Hourly :20
 
 
 # データ
