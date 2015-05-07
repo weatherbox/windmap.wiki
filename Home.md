@@ -2,9 +2,16 @@ WindMap
 ======
 http://tattii.github.io/windmap/
 
-
 [earth](http://earth.nullschool.net/)の高精細版を作る。
 
+
+# 構成
+
+GitHub Pages + Heroku
+
++ FrontEnd  React? + Leaflet + Stream
++ API  node.js
++ Data  Java + MongoDB
 
 # 気象データGPV
 
