@@ -9,7 +9,7 @@ http://tattii.github.io/windmap/
 
 GitHub Pages + Heroku
 
-+ FrontEnd  React? + Leaflet + Stream
++ Front-end  React? + Leaflet + Stream
 + API  node.js
 + Data  Java + MongoDB
 
