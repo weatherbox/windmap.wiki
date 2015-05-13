@@ -34,7 +34,7 @@ http://database.rish.kyoto-u.ac.jp/arch/jmadata/gpv-original.html
 |18    |05:17|
 |21    |08:17|
 
-→ 2時間16〜17分後に更新
+→ 2時間17分後に更新???
 
 
 ```
