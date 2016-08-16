@@ -12,3 +12,6 @@ http://www.sunny-spot.net/emagram/index.html?area=6&etc=ema_sio
 
 # msm emagram
 http://labs.weathernews.jp/EMAGRAM_fcst/index.cgi?WMOID=47936
+
+# MetPy/skewt.py
+https://github.com/metpy/MetPy/blob/master/metpy/plots/skewt.py
