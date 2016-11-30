@@ -1,17 +1,9 @@
 WindMap
 ======
-http://tattii.github.io/windmap/
+http://weatherbox.github.io/windmap/
 
 [earth](http://earth.nullschool.net/)の高精細版を作る。
 
-
-# 構成
-
-GitHub Pages + Heroku
-
-+ Front-end  React? + Leaflet + Stream
-+ API  node.js
-+ Data  Java + MongoDB
 
 # 気象データGPV
 
@@ -23,7 +15,3 @@ GitHub Pages + Heroku
 + 39時間先まで
 + 下層25hPaごとの気圧面(300m)
 
-
-# 風可視化
-
-https://github.com/tattii/stream
