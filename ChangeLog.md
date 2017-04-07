@@ -6,7 +6,7 @@ Lambda update 10min
 - DynamoDB
 
 
-# LFM 2017-03-13
+# LFM sample 2017-03-13
 http://weatherbox.github.io/windmap/lfm/
 
 # Show temp, rain, cloud, pres 2017-03-12
