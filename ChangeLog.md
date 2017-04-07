@@ -5,3 +5,12 @@ Lambda update 10min
 - S3 https://s3-ap-northeast-1.amazonaws.com/amedas/amedas.json
 - DynamoDB
 
+
+# LFM 2017-03-13
+http://weatherbox.github.io/windmap/lfm/
+
+# Show temp, rain, cloud, pres 2017-03-12
+v0.3 http://weatherbox.github.io/windmap/
+
+
+# Add MeteogramSky 2016-12-28
