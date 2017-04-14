@@ -1,3 +1,6 @@
+# Amedas stats 2017-04-14
+https://weatherbox.github.io/amedas/stats/
+
 # Start scraping amedas data 2017-04-07
 https://github.com/weatherbox/amedas/tree/master/data/functions/scrape
 
