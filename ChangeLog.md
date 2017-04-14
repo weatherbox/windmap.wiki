@@ -18,3 +18,6 @@ v0.3 http://weatherbox.github.io/windmap/
 
 # Add MeteogramSky 2016-12-28
 https://weatherbox.github.io/meteogram/
+
+# serverless 2016-09-30
+https://github.com/weatherbox/windmap/milestone/1?closed=1
