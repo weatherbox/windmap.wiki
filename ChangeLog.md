@@ -1,7 +1,7 @@
-# Amedas stats 2017-04-14
+## Amedas stats 2017.04.14
 https://weatherbox.github.io/amedas/stats/
 
-# Start scraping amedas data 2017-04-07
+## Start scraping amedas data 2017.04.07
 https://github.com/weatherbox/amedas/tree/master/data/functions/scrape
 
 Lambda update 10min
@@ -9,15 +9,15 @@ Lambda update 10min
 - DynamoDB
 
 
-# LFM sample 2017-03-13
+## LFM sample 2017.03.13
 http://weatherbox.github.io/windmap/lfm/
 
-# Show temp, rain, cloud, pres 2017-03-12
+## Show temp, rain, cloud, pres 2017.03.12
 v0.3 http://weatherbox.github.io/windmap/
 
 
-# Add MeteogramSky 2016-12-28
+## Add MeteogramSky 2016.12.28
 https://weatherbox.github.io/meteogram/
 
-# serverless 2016-09-30
+## serverless 2016.09.30
 https://github.com/weatherbox/windmap/milestone/1?closed=1
