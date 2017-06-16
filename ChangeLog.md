@@ -1,3 +1,8 @@
+## Real-time warning 2017.06.17
+from http://www.data.jma.go.jp/developer/xmlpull.html
+- https://s3-ap-northeast-1.amazonaws.com/vector-tile/warning/pref.json.gz
+- https://s3-ap-northeast-1.amazonaws.com/vector-tile/warning/city.json.gz
+
 ## warning-area 2017.06.09
 https://weatherbox.github.io/warning-area/
 
