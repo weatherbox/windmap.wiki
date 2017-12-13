@@ -1,3 +1,6 @@
+## Update scraping amedas data 2017.12.14
+https://github.com/weatherbox/amedas/tree/master/data/functions/scrape-geojson
+
 ## Real-time warning map 2017.06.19
 https://weatherbox.github.io/warning/
 
@@ -16,11 +19,12 @@ https://weatherbox.github.io/atmosphere/
 https://weatherbox.github.io/amedas/stats/
 
 ## Start scraping amedas data 2017.04.07
-https://github.com/weatherbox/amedas/tree/master/data/functions/scrape
+*format changed*
+~https://github.com/weatherbox/amedas/tree/master/data/functions/scrape~
 
 Lambda update 10min
-- S3 https://s3-ap-northeast-1.amazonaws.com/amedas/amedas.json
-- DynamoDB
+- S3 https://s3-ap-northeast-1.amazonaws.com/amedas/amedas.json  
+~- DynamoDB~
 
 
 ## LFM sample 2017.03.13
