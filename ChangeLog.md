@@ -1,3 +1,15 @@
+## Sounding map 2018.02.25
+https://weatherbox.github.io/sounding/
+
+## Emagram 2018.02.18
+https://weatherbox.github.io/emagram/
+
+## Sounding data 2018.01.31
+https://s3-ap-northeast-1.amazonaws.com/soundings/sounding-current.json.gz
+
+## Amedas map 2018.01.10
+https://weatherbox.github.io/amedas/gl/
+
 ## Update scraping amedas data 2017.12.14
 https://github.com/weatherbox/amedas/tree/master/data/functions/scrape-geojson
 
